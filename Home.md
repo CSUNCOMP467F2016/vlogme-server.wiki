@@ -1,0 +1,1 @@
+Nothing is here, see the [vlogme-client Wiki](https://github.com/CSUNCOMP467F2016/vlogme-client/wiki/).
